@@ -1,0 +1,7 @@
+enzyme
+To identify compounds inhibiting c-MET and RON enzyme activity, commercially availble ADP-Glo™ Kinase Assay kit (Promega, USA) was utilized. Kinase reaction was carried out in the presence of serial diltions of test compounds with each kinase, the substrate for each enzyme and ATP for 40 minuts to 1 hour. ADP-Glo™ reagent was added to terminate the reaction and deplete the remaining ATP. Then, the kinase detection reagent was added to convert ADP to ATP and the newly synthesized ATP was measured using a luciferase/luciferin reaction. The luminescent signal was proportional to the ADP concentration produced and was correlated with kinase activity. Enzyme activity to a control sample of enzyme that was not exposed to inhibitor (defined as 100% enzyme activity) was calculated. The log dose-enzyme activity plot was constructed for each test compound and the IC50 was calculated from the non-linear regression analysis using Graphpad Prism (version 5.0)
+
+
+cell
+Cells were seeded onto 96-well plate at a density of 5000 cells/well. Next day, cells were treated with c-MET inhibiting compounds or the vehicle (0.1% DMSO as a final concentration) and incubated for 2 days. MTS assay was performed to access the treatment effects on cell proliferation by measuring the absorbance at 490 nM.
+The log dose-response plot for each test compound was constructed by integrating the relative absorbance value to the vehicle treatment. IC50 values for each compound were determined using Graphpad Prism (version 5.0)
