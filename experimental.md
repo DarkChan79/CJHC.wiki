@@ -1,3 +1,4 @@
+
 cmpd 20 : 1H NMR (400 MHz, CHLOROFORM-d) δ 7.40 (dd, J=2.45, 12.72 Hz, 1H), 7.11 (td,
 J=1.99, 8.74 Hz, 2H), 6.89 (t, J=9.05 Hz, 1H), 3.86 (s, 3H), 2.15 (s, 3H)
 
@@ -11,14 +12,14 @@ cmpd 22: 1H NMR (400 MHz, DMSO-d6
 6.01 (br s, 2H), 3.87 (s, 3H)
 
 
-cmpd 23 : 1H NMR (400 MHz, DMSO-d6
-) δ 11.59 (s, 1H), 8.81 (s, 1H), 7.89 (d, J=11.49 Hz,
-1H), 7.36 (d, J=8.80 Hz, 1H)
+cmpd 23 : 1H NMR (400 MHz, CHLOROFORM-d) δ 8.11 (br s, 1H), 7.86 (d, J=8.80 Hz, 1H),
+6.70 (d, J=12.23 Hz, 1H), 4.26 (d, J=6.36 Hz, 2H), 3.91 (s, 3H)
 
 
 cmpd 27: 1H NMR (400 MHz, DMSO-d6
 ) δ 11.59 (s, 1H), 8.81 (s, 1H), 7.89 (d, J=11.49 Hz,
-1H), 7.36 (d, J=8.80 Hz, 1H)
+1H), 7.36 (d, J=8.80 Hz, 1H
+
 
 
 cmpd 28: 1H NMR (400 MHz, DMSO-d6
